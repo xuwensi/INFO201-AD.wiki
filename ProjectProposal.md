@@ -2,7 +2,7 @@
 
 **Working Title**
 
-**Team Member Names**
+**Team Member Names**  
 Wensi Xu  
 Kelvin Kam  
 Chris Yee  
