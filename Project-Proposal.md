@@ -1,8 +1,8 @@
 ---
-title: "Project Proposal"
-author: "Wensi Xu, Kelvin Kam, Chris Yee, Hannah Shin"
-date: "11/03/2019"
-output: html_document
+title: "Project Proposal"  
+author: "Wensi Xu, Kelvin Kam, Chris Yee, Hannah Shin"  
+date: "11/03/2019"  
+output: html_document  
 ---
 
 ```{r setup, include=FALSE}
