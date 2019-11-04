@@ -75,14 +75,12 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
     
   * Kelvin: Technical Research
     + Role: Keeping track of what formula 1 team changed every season
-    + Goals: Finding all the technical detail such as the car’s power unit
-      + 
-      + 
+    + Goals: 
+      + Finding all the technical detail such as the car’s power unit
   
   * Chris:  
     + Role:  
     + Goals:   
-      + 
       + 
 
   * Team logistics: 
