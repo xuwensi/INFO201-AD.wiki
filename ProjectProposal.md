@@ -1,8 +1,8 @@
 ### **Code Name:**  
-**Fast and Furious**
+Fast and Furious
 
 ### **Working Title:**  
-**The Lowering Of Carbon Emissions Through Innovative Automotive Designs**
+The Lowering Of Carbon Emissions Through Innovative Automotive Designs
 
 ### **Team Member Names**  
 Wensi Xu  
