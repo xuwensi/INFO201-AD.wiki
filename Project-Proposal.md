@@ -34,17 +34,28 @@ Autumn 2019
   <RQ #2 text>
   
 * 3.0 Possible data sets  
-  Name: Formula 1 Race Data 
-  This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.  
-  https://www.kaggle.com/cjgdev/formula-1-race-data-19502017  
-  Number of observations: 23781  
-  Number of attributes: 68  
+  + <dataset 1>  
 
-Name: Formula 1 Race Fan Rating  
-  This data set was updated to Kaggle.com by a coding mind on Sep.4th, 2018. It contains data about Formula one since 2008, describing all F1 races. The dataset was collected from racefans.net and merged with race details from ergast.com  
+    Name: Formula 1 Race Data 
+
+    This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.  
+
+    https://www.kaggle.com/cjgdev/formula-1-race-data-19502017  
+
+    Number of observations: 23781  
+
+    Number of attributes: 68  
+
+  + <dataset 2>
+
+    Name: Formula 1 Race Fan Rating  
+
+    This data set was updated to Kaggle.com by a coding mind on Sep.4th, 2018. It contains data about Formula one since 2008, describing all F1 races. The dataset was collected from racefans.net and merged with race details from ergast.com  
 https://www.kaggle.com/codingminds/formula-1-race-fan-ratings   
-  Number of observations: 202   
-  Number of attributes: 7   
+
+    Number of observations: 202   
+
+    Number of attributes: 7   
 
 * 4.0 Information Visualizations
 
