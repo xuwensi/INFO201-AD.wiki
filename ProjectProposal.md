@@ -63,7 +63,7 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
 ### **5.0 Team Coordination**  
   * Hannah:  
     + Role: Visuals  
-    + Personal goals:   
+    + Goals:   
       + To create a simple interface design for the website.   
       + Avoiding overwhelming or complicated designs and jargon.  
       
@@ -73,15 +73,17 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
       + To create an informative and interesting data analysis report  
       + Research and gather information  
     
-  * Kelvin: Technical Research
-    + Role: Keeping track of what formula 1 team changed every season
+  * Kelvin:
+    + Role: Technical Research
     + Goals: 
       + Finding all the technical detail such as the car’s power unit
-  
+      + Keeping track of what formula 1 team changed every season
+
   * Chris:  
-    + Role:  
+    + Role: Data Management
     + Goals:   
-      + 
+      + Organize information into a way that is more understandable.
+      + Construct visual charts to display information
 
   * Team logistics: 
     + Meeting: Friday 2:30 p.m. 
