@@ -73,9 +73,9 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
       + To create an informative and interesting data analysis report  
       + Research and gather information  
     
-  * Kelvin:  
-    + Role:   
-    + Goals:   
+  * Kelvin: Technical Research
+    + Role: Keeping track of what formula 1 team changed every season
+    + Goals: Finding all the technical detail such as the car’s power unit
       + 
       + 
   
