@@ -64,7 +64,7 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
 >This graphic compares the pit stop times between different race cars. We will use this form of graphic to relay the variations in winning times throughout the Formula 1 years to represent the change in engine manufacturing.   
 (source:https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html)  
 
-https://pbs.twimg.com/media/DAbmOyvXUAAW1Hl.jpg
+![](https://pbs.twimg.com/media/DAbmOyvXUAAW1Hl.jpg)
 
 >This graphic shows the view of the differences in wheelbases amongst different race cars. We plan to use this form of graphic to visually show our users the physical change in the engine design throughout the Formula 1 years.  
 (source: https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15)  
