@@ -95,8 +95,8 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
 <if you have questions, please include them here>  
 
 ### **7.0 References**    
-[1] 
-[2]
+[1] 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.  
+[2] (n.d.). Retrieved from https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15.
 
 
 
