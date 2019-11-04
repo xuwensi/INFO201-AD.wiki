@@ -14,18 +14,18 @@ The Information School
 University of Washington  
 Autumn 2019  
 
-### * **1.0 Introduction**
-  + 1.1 Problem Situation. <text>  
-  + 1.2 What is the problem? <Cars in the past have been extremely fuel-inefficient and as greenhouse gas is becoming an increasing concern in our world, which is leading to global warming, mass extinction, etc. The technology in formula one has become increasingly innovative with the use of smaller, more efficient engine systems. This is shown through how lap times have been steadily decreasing while the displacement of f1 engines has also been slowly decreasing. The innovative technology used in formula 1 is also influencing the current road car industry.>  
-  + 1.3 What does it matter? <text>
-  + 1.4 How it will be addressed? <text>
+###  **1.0 Introduction**
+  * 1.1 Problem Situation. <text>  
+  * 1.2 What is the problem? <Cars in the past have been extremely fuel-inefficient and as greenhouse gas is becoming an increasing concern in our world, which is leading to global warming, mass extinction, etc. The technology in formula one has become increasingly innovative with the use of smaller, more efficient engine systems. This is shown through how lap times have been steadily decreasing while the displacement of f1 engines has also been slowly decreasing. The innovative technology used in formula 1 is also influencing the current road car industry.>  
+  * 1.3 What does it matter? <text>
+  * 1.4 How it will be addressed? <text>
   
-### * **2.0 Research Questions**  
+### **2.0 Research Questions**  
   <RQ #1 text>
   <RQ #2 text>
   
-### * **3.0 Possible data sets**   
-  + <dataset 1>  
+### **3.0 Possible data sets**   
+  * <dataset 1>  
 
     + Name: Formula 1 Race Data 
 
@@ -37,7 +37,7 @@ Autumn 2019
 
     + Number of attributes: 68  
 
-  + <dataset 2>
+  * <dataset 2>
 
     + Name: Formula 1 Race Fan Rating  
 
@@ -48,7 +48,7 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
 
     + Number of attributes: 7   
 
-### * **4.0 Information Visualizations**  
+### **4.0 Information Visualizations**  
 
 ![](https://www.formula1.com/content/fom-website/en/results/awards/dhl-fastest-pit-stop-2017/_jcr_content/featureContent/image_301935656.img.jpg/1511794134481.jpg)
 
@@ -60,41 +60,41 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
 >This graphic shows the view of the differences in wheelbases amongst different race cars. We plan to use this form of graphic to visually show our users the physical change in the engine design throughout the Formula 1 years.  
 (source: https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15)  
 
-### * **5.0 Team Coordination**  
-  + Hannah:  
+### **5.0 Team Coordination**  
+  * Hannah:  
     + Role: Visuals  
     + Personal goals:   
       + To create a simple interface design for the website.   
       + Avoiding overwhelming or complicated designs and jargon.  
       
-  + Wensi:  
+  * Wensi:  
     + Role: Research  
     + Goals:   
       + To create an informative and interesting data analysis report  
       + Research and gather information  
     
-  + Kelvin:  
+  * Kelvin:  
     + Role:   
     + Goals:   
       + 
       + 
   
-  + Chris:  
+  * Chris:  
     + Role:  
     + Goals:   
       + 
       + 
 
-  + Team logistics: 
+  * Team logistics: 
     + Meeting: ?  
     + Communication: Facebook Messenger    
     + Meet as a group one week before its due and work collaboratively as a team to ensure it meets the rubric’s requirements. Comment on messenger for peer suggestions and meet for a final review before submitting.      
     + Breakdown: Send assignment into chat and assign each person a portion of work     
 
-### * **6.0 Questions for Teaching Team**  
+### **6.0 Questions for Teaching Team**  
 <if you have questions, please include them here>  
 
-### * **7.0 References**    
+### **7.0 References**    
 [1] 
 [2]
 
