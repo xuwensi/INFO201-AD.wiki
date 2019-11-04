@@ -1,23 +1,14 @@
----
-title: "Project Proposal"  
-author: "Wensi Xu, Kelvin Kam, Chris Yee, Hannah Shin"  
-date: "11/03/2019"  
-output: html_document  
----
+**Project Code Name**
 
-```{r setup, include=FALSE}
-library("dplyr")
-library("ggplot2")
+**Working Title**
 
-```
+**Team Member Names**
+Wensi Xu  
+Kelvin Kam  
+Chris Yee  
+Hannah Shin  
 
-  
-<project title>
-
-Project:<code name>  
-
-<Wensi Xu, Kelvin Kam, Chris Yee, Hannah Shin>  
-
+**Affiliation**  
 Info-201: Technical Foundations of Informatics  
 The Information School  
 University of Washington  
