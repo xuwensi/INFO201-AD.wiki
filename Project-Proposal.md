@@ -18,14 +18,14 @@ Project:<code name>
 
 <Wensi Xu, Kelvin Kam, Chris Yee, Hannah Shin>  
 
-Info-201: Technical Foundations of Informatics
-The Information School
-University of Washington
-Autumn 2019
+Info-201: Technical Foundations of Informatics  
+The Information School  
+University of Washington  
+Autumn 2019  
 
-* 1.0 Introduction
-  + 1.1 Problem Situation. <text>
-  + 1.2 What is the problem? <Cars in the past have been extremely fuel-inefficient and as greenhouse gas is becoming an increasing concern in our world, which is leading to global warming, mass extinction, etc. The technology in formula one has become increasingly innovative with the use of smaller, more efficient engine systems. This is shown through how lap times have been steadily decreasing while the displacement of f1 engines has also been slowly decreasing. The innovative technology used in formula 1 is also influencing the current road car industry.>
+* 1.0 Introduction  
+  + 1.1 Problem Situation. <text>  
+  + 1.2 What is the problem? <Cars in the past have been extremely fuel-inefficient and as greenhouse gas is becoming an increasing concern in our world, which is leading to global warming, mass extinction, etc. The technology in formula one has become increasingly innovative with the use of smaller, more efficient engine systems. This is shown through how lap times have been steadily decreasing while the displacement of f1 engines has also been slowly decreasing. The innovative technology used in formula 1 is also influencing the current road car industry.>  
   + 1.3 What does it matter? <text>
   + 1.4 How it will be addressed? <text>
   
