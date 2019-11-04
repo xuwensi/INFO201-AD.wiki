@@ -86,7 +86,7 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
       + 
 
   * Team logistics: 
-    + Meeting: ?  
+    + Meeting: Friday 2:30 p.m. 
     + Communication: Facebook Messenger    
     + Meet as a group one week before its due and work collaboratively as a team to ensure it meets the rubric’s requirements. Comment on messenger for peer suggestions and meet for a final review before submitting.      
     + Breakdown: Send assignment into chat and assign each person a portion of work     
