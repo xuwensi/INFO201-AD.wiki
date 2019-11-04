@@ -98,7 +98,7 @@ https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
     + Breakdown: Send assignment into chat and assign each person a portion of work     
 
 ### **6.0 Questions for Teaching Team**  
-<if you have questions, please include them here>  
+None. 
 
 ### **7.0 References**    
 [1] 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.  
