@@ -35,30 +35,28 @@ Autumn 2019
   
 * 3.0 Possible data sets
 Name: Formula 1 Race Data 
-This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.
-https://www.kaggle.com/cjgdev/formula-1-race-data-19502017
-Number of observations: 23781
-Number of attributes: 68
+This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.  
+https://www.kaggle.com/cjgdev/formula-1-race-data-19502017  
+Number of observations: 23781  
+Number of attributes: 68  
 
-Name: Formula 1 Race Fan Rating
-This data set was updated to Kaggle.com by a coding mind on Sep.4th, 2018. It contains data about Formula one since 2008, describing all F1 races. The dataset was collected from racefans.net and merged with race details from ergast.com
-https://www.kaggle.com/codingminds/formula-1-race-fan-ratings
-Number of observations: 202
-Number of attributes: 7
+Name: Formula 1 Race Fan Rating  
+This data set was updated to Kaggle.com by a coding mind on Sep.4th, 2018. It contains data about Formula one since 2008, describing all F1 races. The dataset was collected from racefans.net and merged with race details from ergast.com  
+https://www.kaggle.com/codingminds/formula-1-race-fan-ratings  
+Number of observations: 202  
+Number of attributes: 7  
 
 * 4.0 Information Visualizations
 
 ![](pics/pitstops.jpg)
 
->This graphic compares the pit stop times between different race cars. We will use this form of graphic to relay the variations in winning times throughout the Formula 1 years to represent the change in engine manufacturing. (source:
-
-https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html)
+>This graphic compares the pit stop times between different race cars. We will use this form of graphic to relay the variations in winning times throughout the Formula 1 years to represent the change in engine manufacturing.   
+(source:https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html)  
 
 ![](pics/wheelbases.jpg)
 
->This graphic shows the view of the differences in wheelbases amongst different race cars. We plan to use this form of graphic to visually show our users the physical change in the engine design throughout the Formula 1 years.
-
-(source: https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15)
+>This graphic shows the view of the differences in wheelbases amongst different race cars. We plan to use this form of graphic to visually show our users the physical change in the engine design throughout the Formula 1 years.  
+(source: https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15)  
 
 * 5.0 Team Coordination
   + Hannah:  
@@ -87,11 +85,11 @@ https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html)
 
   + Team logistics: 
     + Meeting: ?  
-    + Communication: Facebook Messenger  
-    + Meet as a group one week before its due and work collaboratively as a team to ensure it meets the rubric’s requirements. Comment on messenger for peer suggestions and meet for a final review before submitting.    
-    + Breakdown: Send assignment into chat and assign each person a portion of work   
+    + Communication: Facebook Messenger    
+    + Meet as a group one week before its due and work collaboratively as a team to ensure it meets the rubric’s requirements. Comment on messenger for peer suggestions and meet for a final review before submitting.      
+    + Breakdown: Send assignment into chat and assign each person a portion of work     
 
-* 6.0 Questions for Teaching Team
+* 6.0 Questions for Teaching Team  
 <if you have questions, please include them here>  
 
 * 7.0 References  
