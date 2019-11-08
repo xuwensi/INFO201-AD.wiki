@@ -20,7 +20,7 @@ Autumn 2019
   * 1.1 Problem Situation:  
 Current emissions from automotive vehicles are creating dangerous levels of greenhouse gas in our world.  
   * 1.2 What is the problem?  
-Cars in the past have been extremely fuel-inefficient and as greenhouse gas is becoming an increasing concern in our world, which is leading to global warming, mass extinction, etc. The technology in formula one has become increasingly innovative with the use of smaller, more efficient engine systems. This is shown through how lap times have been steadily decreasing while the displacement of f1 engines has also been slowly decreasing. The innovative technology used in formula 1 is also influencing the current road car industry.  
+Cars in the past have been extremely fuel-inefficient and as greenhouse gas is becoming an increasing concern in our world, which is leading to global warming, mass extinction, etc. The technology in formula one has become increasingly innovative with the use of smaller, more efficient engine systems.(V12 era, V10 era, V8 era, and the current Turbo-hybrid V6 era) This is shown through how lap times have been steadily decreasing while the displacement of f1 engines has also been slowly decreasing. The innovative technology used in formula 1 is also influencing the current road car industry.  
   * 1.3 What does it matter?   
 If nothing is being done to solve this issue. The people of the world will start to experience more extreme weather that can cause a negative effect on how people live and cause more animals to go extinct due to the harsher climates.
   * 1.4 How it will be addressed？  
