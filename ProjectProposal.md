@@ -2,7 +2,7 @@
 Fast and Furious
 
 ### **Working Title:**  
-The Lowering Of Carbon Emissions Through Innovative Automotive Designs
+Formula 1 Safety
 
 ### **Team Member Names**  
 Wensi Xu  
@@ -18,7 +18,29 @@ Autumn 2019
 
 ###  **1.0 Introduction**
   * 1.1 Problem Situation:  
-Current emissions from automotive vehicles are creating dangerous levels of greenhouse gas in our world. Our potential stakeholders will be automotive manufacturers, government departments that are responsible for global warming, and environmental associations.   
+     * Direct stakeholders: The F1 drivers and the workers on their teams, their companies, and manufacturers of the cars and the parts.   
+     * Indirect stakeholders: Viewers and families of racers.   
+
+     * (see the Envisioning Cards). What values and tensions are in play for societies and individual people?   
+        Choose Desired Values: There are specific parts of the cars designed to protect the drivers from extensive damage 
+Elicit Stakeholder Views and Values: The producers of the shows (direct stakeholders) affect the safety of the drivers but in doing so may deter fans from watching the shows due to the sacrificed aesthetic for safety.       
+
+     * What are the general issues at stake?   
+         * The lives of the drivers    
+         * The ethical argument between money, aesthetics, and safety when it comes to buying safer parts for the car   
+   
+     * What policy and ethical elements bear on the problem?    
+         * Is sacrificing safety worth the financial costs and program aesthetics?   
+
+     * How are you building on this work?   
+         * By visually showcasing the overview comparisons and the condensed data all on one centralized source   
+
+     * Why do you care about this problem and what motivates you to work on it?   
+         * Everyone’s life is important, therefore we should always strive to improve safety in any dangerous situation. There are countless accounts of companies sacrificing the safety of their clients for the sake of saving money or for visual purposes.   
+
+     * Representation over time: As time went on, more and more information about certain car parts and new safety protocols have had immensely decreased the number of crashed in the past few decades.
+Work of the future: Changing the current system by introducing new tests and new materials may decrease the racing speed times, however, it also decreases the risks of the driver’s life.
+ 
   * 1.2 What is the problem?  
 Cars in the past have been extremely fuel-inefficient and as greenhouse gas is becoming an increasing concern in our world, which is leading to global warming, mass extinction, etc. The technology in formula one has become increasingly innovative with the use of smaller, more efficient engine systems. (V12 era, V10 era, V8 era, and the current Turbo-hybrid V6 era) This is shown through how lap times have been steadily decreasing while the displacement of f1 engines has also been slowly decreasing. The innovative technology used in formula 1 is also influencing the current road car industry.  
   * 1.3 What does it matter?   
