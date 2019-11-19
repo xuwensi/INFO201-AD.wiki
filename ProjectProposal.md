@@ -56,40 +56,31 @@ We will also be data wrangling the different datasets from each decade of F1 and
   <How has the number of crashes and deaths decreased throughout the decades?>
   <What caused the increase or decrease in deaths and risk in the F1 races?>
   
-### **3.0 Possible data sets**   
-  * <dataset 1>  
+### **3.0 The data set**   
+    * Name: Formula 1 Race Data    
 
-    + Name: Formula 1 Race Data 
+    * This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons.    
 
-    + This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons.
+    * https://www.kaggle.com/cjgdev/formula-1-race-data-19502017     
 
-    + https://www.kaggle.com/cjgdev/formula-1-race-data-19502017  
+    * Number of observations: 23781    
 
-    + Number of observations: 23781  
+    * Number of attributes: 68     
 
-    + Number of attributes: 68  
+    * Source cleanliness: High. Data preparation is not needed.   
+     
+    * Used Appropriate collection methods: Unknown   
 
-    + Source cleanliness: High. Data preparation is not needed.
-    
-    + Used Appropriate collection methods: Unknown
+    * Appropriate provenance and curation: Unknown. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.   
 
-    + Appropriate provenance and curation: Unknown. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.  
+    * Algorithmic bias: None   
 
-    + Algorithmic bias: None
+    * Data weaponization potential: None   
 
-    + Data weaponization potential: None
+### **4.0 Information Visualizations**   
+First, we visualized the data set by giving the user a general sense of where F1 races occur around the world by creating an interactive map showing the exact locations of where each race track is around the world. Clicking on the location will allow the user to get more detailed information such as the track’s name. 
+Second, we created a bar chart to compare the injury and collisions that occurred from 1970-2017, allowing the users to get a general sense of how safety has improved in formula one, with incidents decreasing over the years.
 
-### **4.0 Information Visualizations**  
-
-![](https://www.formula1.com/content/fom-website/en/results/awards/dhl-fastest-pit-stop-2017/_jcr_content/featureContent/image_301935656.img.jpg/1511794134481.jpg)
-
->This graphic compares the pit stop times between different race cars. We will use this form of graphic to relay the variations in winning times throughout the Formula 1 years to represent the change in engine manufacturing.   
-(source:https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html)  
-
-![](https://pbs.twimg.com/media/DAbmOyvXUAAW1Hl.jpg)
-
->This graphic shows the view of the differences in wheelbases amongst different race cars. We plan to use this form of graphic to visually show our users the physical change in the engine design throughout the Formula 1 years.  
-(source: https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15)  
 
 ### **5.0 Team Coordination**  
   * Hannah:  
