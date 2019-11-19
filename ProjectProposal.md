@@ -58,25 +58,16 @@ We will also be data wrangling the different datasets from each decade of F1 and
   
 ### **3.0 The data set**   
 
-    * Name: Formula 1 Race Data    
-
-    * This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons.    
-
-    * https://www.kaggle.com/cjgdev/formula-1-race-data-19502017     
-
-    * Number of observations: 23781    
-
-    * Number of attributes: 68     
-
-    * Source cleanliness: High. Data preparation is not needed.   
-     
-    * Used Appropriate collection methods: Unknown   
-
-    * Appropriate provenance and curation: Unknown. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.   
-
-    * Algorithmic bias: None   
-
-    * Data weaponization potential: None   
+* Name: Formula 1 Race Data    
+* This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons.    
+* https://www.kaggle.com/cjgdev/formula-1-race-data-19502017     
+* Number of observations: 23781    
+* Number of attributes: 68     
+* Source cleanliness: High. Data preparation is not needed.   
+* Used Appropriate collection methods: Unknown    
+* Appropriate provenance and curation: Unknown. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.   
+* Algorithmic bias: None   
+* Data weaponization potential: None    
 
 ### **4.0 Information Visualizations**   
 First, we visualized the data set by giving the user a general sense of where F1 races occur around the world by creating an interactive map showing the exact locations of where each race track is around the world. Clicking on the location will allow the user to get more detailed information such as the track’s name. 
