@@ -41,23 +41,27 @@ Elicit Stakeholder Views and Values: The producers of the shows (direct stakehol
      * Representation over time: As time went on, more and more information about certain car parts and new safety protocols have had immensely decreased the number of crashed in the past few decades.
 Work of the future: Changing the current system by introducing new tests and new materials may decrease the racing speed times, however, it also decreases the risks of the driver’s life.
  
-  * 1.2 What is the problem?  
-Cars in the past have been extremely fuel-inefficient and as greenhouse gas is becoming an increasing concern in our world, which is leading to global warming, mass extinction, etc. The technology in formula one has become increasingly innovative with the use of smaller, more efficient engine systems. (V12 era, V10 era, V8 era, and the current Turbo-hybrid V6 era) This is shown through how lap times have been steadily decreasing while the displacement of f1 engines has also been slowly decreasing. The innovative technology used in formula 1 is also influencing the current road car industry.  
+  * 1.2 What is the problem?    
+What variables caused the decrease in the number of car crashes in the F1 races over the years?          
+
   * 1.3 What does it matter?   
-If nothing is being done to solve this issue. The people of the world will start to experience more extreme weather that can cause a negative effect on how people live and cause more animals to go extinct due to the harsher climates.
+This is important because Formula 1 is one of the top racing shows in the country, which means that there are thousands of viewers. People watch these shows but seldom think about the risks associated with racing going hundreds of miles per hour. Every piece of the car and passing every protocol counts. It is extremely distressing to see a racer lose their life on live television, therefore having a website that condenses and presents all of the previous data and trends to hopefully help the direct stakeholders understand how to continuously prevent accidents from occurring.   
+
   * 1.4 How it will be addressed？  
-By analyzing the data sets found during our research we can find and display supporting evidence that can push car industries to adopt more innovative technology with the use of smaller displacement engines and the addition of hybrid systems that can perform similar or even additional power.
-  
+We will be addressing the problem by visualizing the trends of car accidents throughout the decades of F1. By showcasing the trend and providing a universal point for all of the data, the direct workers for F1 can look into this data and see where their new measures were effective and ineffective for increasing safety for drivers.   
+We will also be data wrangling the different datasets from each decade of F1 and join them by their ID column to compare the data.    
+
 ### **2.0 Research Questions**    
-  <How does changing part of a car, such as the wheels, help with the efficiency of the car run time? >  
-  <Does different engine designs contribute to a different amount of carbon being emitted?>
+  <How many lives were impacted or sacrificed purely for the sake of aesthetics and/or money?>
+  <How has the number of crashes and deaths decreased throughout the decades?>
+  <What caused the increase or decrease in deaths and risk in the F1 races?>
   
 ### **3.0 Possible data sets**   
   * <dataset 1>  
 
     + Name: Formula 1 Race Data 
 
-    + This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.  
+    + This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons.
 
     + https://www.kaggle.com/cjgdev/formula-1-race-data-19502017  
 
@@ -65,16 +69,15 @@ By analyzing the data sets found during our research we can find and display sup
 
     + Number of attributes: 68  
 
-  * <dataset 2>
+    + Source cleanliness: High. Data preparation is not needed.
+    
+    + Used Appropriate collection methods: Unknown
 
-    + Name: Formula 1 Race Fan Rating  
+    + Appropriate provenance and curation: Unknown. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.  
 
-    + This data set was updated to Kaggle.com by a coding mind on Sep.4th, 2018. It contains data about Formula one since 2008, describing all F1 races. The dataset was collected from racefans.net and merged with race details from ergast.com  
-https://www.kaggle.com/codingminds/formula-1-race-fan-ratings   
+    + Algorithmic bias: None
 
-    + Number of observations: 202   
-
-    + Number of attributes: 7   
+    + Data weaponization potential: None
 
 ### **4.0 Information Visualizations**  
 
