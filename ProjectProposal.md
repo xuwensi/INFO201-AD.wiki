@@ -102,8 +102,11 @@ Learned lessons: We learned that even though we get data straight from reliable 
 
 ### **Appendix 2: Reflections**
 * Hannah: Even though this class is mainly based around helping us code, I have come to the realization that I am a terrible coder. Therefore, when deciding how to split up the work, I found myself to be more useful on the side of research and articulating our findings in written form. We definitely struggled a bit in the beginning when we were establishing the foundations of our project and the problem we were trying to solve; it felt as though we were on different pages regarding the direction of our project. I did not really understand the data and foolishly failed to make an effort to understand it until we met up again to clarify the goals of our project. It took some time but after discussing the project again, we successfully established our foundation. This clarification meeting definitely needed to happen earlier, so that is something that we will be pushing for in the future as our project comes to a finish.
-* Wensi:   
+
+* Wensi: Over the course of doing the project, since I am bad at writing, I was mostly responsible for coding the user interface, server, and graphs. I practiced markdown by reformatting the Wiki in our GitHub repository and learned to use shiny by coding the UI and server. One thing that I found frustrating was that the topic of our first project proposal did not have any matched dataset we could use. Therefore, my group had to shift out focus and redo the entire project. However, we were able to use the same datasets because the status column enables us to focus on how safety had been increasing in formula one. For the projects in the future, I will consider more carefully how I will address the problem and if the topic is suitable. This project also developed my identity as a coder and an innovator. In sum, these are the things that I learned from this project.  
+ 
 * Kelvin:   
+
 * Chris:   
 
 ### **Appendix 3: Use of Envisioning Cards**
