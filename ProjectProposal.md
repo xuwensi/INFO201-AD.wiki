@@ -89,14 +89,14 @@ Learned lessons: We learned that even though we get data straight from reliable 
 [3] History of F1 Safety. (n.d.). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety.html.   
 
 ### **Appendix 1: DataDictionary**
-```{r dataDictionary, echo = FALSE}
-library("knitr")
-dataDictionary <- data.frame(
-   "Variable Name" = c("circuitRef", "location", "country", "lat", "lng", "num_accident", "year", "n"), 
-   "Description" = c("The name of the circuit", "The name of the location", "Country name", "Latitude of the location", "Longitude of the location", "The total number of accident happened", "Year of the race", "Count of number of collision and injuries"), 
-   "Data Type" = c("String", "String", "String", "Float", "Float", "Integer", "Integer", "Integer"), 
-   "Measurement Type" = c("Nominal", "Nominal", "Nominal", "Ordinal", "Ordinal", "Ratio", "Ordinal", "Ratio")
-)
-kable(dataDictionary)
-```
+| Variable Name | Description | Data Type | Measurement Type|
+| --- | --- | ---| ---|
+| circuitRef | The name of the circuit | String | Nominal |
+| location | The name of the location | String | Nominal |
+| country | Country name | String | Nominal |
+| lat | Latitude of the location | Float | Ordinal |
+| lng | Longitude of the location | Float | Ordinal |
+| num_accident | The total number of accident happened | Integer | Ratio |
+| year | Year of the race | Integer | Ordinal |
+| n | Count of number of collision and injuries | Integer | Ratio |
 
