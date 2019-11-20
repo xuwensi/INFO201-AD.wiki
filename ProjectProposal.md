@@ -74,7 +74,16 @@ First, we visualized the data set by giving the user a general sense of where F1
 Second, we created a bar chart to compare the injury and collisions that occurred from 1970-2017, allowing the users to get a general sense of how safety has improved in formula one, with incidents decreasing over the years.
 
 
-### **5.0 Team Coordination**  
+### **5.0 Technical description of Shiny application**  
+
+
+### **6.0 Questions for Teaching Team**  
+None. 
+
+### **7.0 References**    
+[1] 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.  
+[2] (n.d.). Retrieved from https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15.
+
   * Hannah:  
     + Role: Visuals  
     + Goals:   
@@ -103,14 +112,5 @@ Second, we created a bar chart to compare the injury and collisions that occurre
     + Meeting: Friday 2:30 p.m. 
     + Communication: Facebook Messenger    
     + Meet as a group one week before its due and work collaboratively as a team to ensure it meets the rubric’s requirements. Comment on messenger for peer suggestions and meet for a final review before submitting.      
-    + Breakdown: Send assignment into chat and assign each person a portion of work     
-
-### **6.0 Questions for Teaching Team**  
-None. 
-
-### **7.0 References**    
-[1] 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.  
-[2] (n.d.). Retrieved from https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15.
-
-
+    + Breakdown: Send assignment into chat and assign each person a portion of work   
 
