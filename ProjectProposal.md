@@ -52,9 +52,9 @@ We will be addressing the problem by visualizing the trends of car accidents thr
 We will also be data wrangling the different datasets from each decade of F1 and join them by their ID column to compare the data.    
 
 ### **2.0 Research Questions**    
-  < How many lives were impacted or sacrificed purely for the sake of aesthetics and/or money? >   
-  < How has the number of crashes and deaths decreased throughout the decades? >   
-  < What caused the increase or decrease in deaths and risk in the F1 races? >   
+  * How many lives were impacted or sacrificed purely for the sake of aesthetics and/or money?   
+  * How has the number of crashes and deaths decreased throughout the decades?      
+  * What caused the increase or decrease in deaths and risk in the F1 races?      
   
 ### **3.0 The data set**   
 
