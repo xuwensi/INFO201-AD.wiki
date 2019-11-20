@@ -102,3 +102,10 @@ Learned lessons: We learned that even though we get data straight from reliable 
 
 ### **Appendix 2: Reflections**
 * Hannah: Even though this class is mainly based around helping us code, I have come to the realization that I am a terrible coder. Therefore, when deciding how to split up the work, I found myself to be more useful on the side of research and articulating our findings in written form. We definitely struggled a bit in the beginning when we were establishing the foundations of our project and the problem we were trying to solve; it felt as though we were on different pages regarding the direction of our project. I did not really understand the data and foolishly failed to make an effort to understand it until we met up again to clarify the goals of our project. It took some time but after discussing the project again, we successfully established our foundation. This clarification meeting definitely needed to happen earlier, so that is something that we will be pushing for in the future as our project comes to a finish.
+* Wensi:   
+* Kelvin:   
+* Chris:   
+
+### **Appendix 3: Use of Envisioning Cards**
+We mainly referred to the envisioning cards during the discussion of our stakeholders and the future implications of our research. The envisioning cards gave us a great starting point to develop research questions and to establish our goals with the project.
+
