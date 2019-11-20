@@ -75,15 +75,19 @@ Second, we created a bar chart to compare the injury and collisions that occurre
 
 
 ### **5.0 Technical description of Shiny application**  
+We downloaded our data as CSV files from Kaggle. The packages we used in this project are “dplyr”, “knitr”, “ggplot2”, “leaflet” and “shiny”. We created a data folder and stored all the CSV files in the folder. We created “my_ui.R” and “my_server.R” to store the codes of the user interface and server. Two graphs were created: a geographical map and a bar chart. The geographical map shows the number of injuries in different locations, providing our users with a more detailed and easily understandable visualization. The bar chart compared the total number of injuries and collisions by years, showing the users how safety has been improved in formula one.
 
-
-### **6.0 Questions for Teaching Team**  
-None. 
+### **6.0 Conclusion**  
+* Strengths: Our data and evidence showcase a strong trend, which means that we have a strong correlation case for determining what factors may have led to increased safety.    
+* Weaknesses: Although there are a lot of viewers watching F1, the problem we are discussing does not tackle hot issues such as homelessness or environmental disturbances. Therefore, we were pretty limited to legitimate and relatable data sources. The F1 data on the website mainly just provided a list of differences made, but no evidence of the solid data backing up how those changes decreased safety risks.
+Learned lessons: We learned that even though we get data straight from reliable sources, we still need to be cautious with what we are wrangling from the data set to prevent unnecessary overload of information that does not pertain to our topic. We also learned that certain parts of the dataset can be “spotty”, which caused us to look for different column relationships.   
+* Future work: Maybe people who have the desire to look further into the data about safety for F1 can go more in-depth with their research to not only find the correlation between safety changes and the number of accidents but also find a correlation to specific changes such as maybe engine sizes to present a more detailed case.
 
 ### **7.0 References**    
 [1] 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.  
 [2] (n.d.). Retrieved from https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15.
 
+### **8.0 Team Coordination**
   * Hannah:  
     + Role: Visuals  
     + Goals:   
