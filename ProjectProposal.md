@@ -88,34 +88,14 @@ Learned lessons: We learned that even though we get data straight from reliable 
 [2] (n.d.). Retrieved from https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15.   
 [3] History of F1 Safety. (n.d.). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety.html.   
 
-### **8.0 Team Coordination**
-  * Hannah:  
-    + Role: Visuals  
-    + Goals:   
-      + To create a simple interface design for the website.   
-      + Avoiding overwhelming or complicated designs and jargon.  
-      
-  * Wensi:  
-    + Role: Research  
-    + Goals:   
-      + To create an informative and interesting data analysis report  
-      + Research and gather information  
-    
-  * Kelvin:
-    + Role: Technical Research
-    + Goals: 
-      + Finding all the technical detail such as the car’s power unit
-      + Keeping track of what formula 1 team changed every season
-
-  * Chris:  
-    + Role: Data Management
-    + Goals:   
-      + Organize information found during research.
-      + Construct visual graphics to display information more clearly.
-
-  * Team logistics: 
-    + Meeting: Friday 2:30 p.m. 
-    + Communication: Facebook Messenger    
-    + Meet as a group one week before its due and work collaboratively as a team to ensure it meets the rubric’s requirements. Comment on messenger for peer suggestions and meet for a final review before submitting.      
-    + Breakdown: Send assignment into chat and assign each person a portion of work   
+### **Appendix 1: DataDictionary**
+```{r dataDictionary, echo = FALSE}
+dataDictionary <- data.frame(
+   "Variable Name" = c("circuitRef", "location", "country", "lat", "lng", "num_accident", "year", "n"), 
+   "Description" = c("The name of the circuit", "The name of the location", "Country name", "Latitude of the location", "Longitude of the location", "The total number of accident happened", "Year of the race", "Count of number of collision and injuries"), 
+   "Data Type" = c("String", "String", "String", "Float", "Float", "Integer", "Integer", "Integer"), 
+   "Measurement Type" = c("Nominal", "Nominal", "Nominal", "Ordinal", "Ordinal", "Ratio", "Ordinal", "Ratio")
+)
+kable(dataDictionary)
+```
 
