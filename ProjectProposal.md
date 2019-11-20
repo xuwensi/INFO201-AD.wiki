@@ -90,6 +90,7 @@ Learned lessons: We learned that even though we get data straight from reliable 
 
 ### **Appendix 1: DataDictionary**
 ```{r dataDictionary, echo = FALSE}
+library("knitr")
 dataDictionary <- data.frame(
    "Variable Name" = c("circuitRef", "location", "country", "lat", "lng", "num_accident", "year", "n"), 
    "Description" = c("The name of the circuit", "The name of the location", "Country name", "Latitude of the location", "Longitude of the location", "The total number of accident happened", "Year of the race", "Count of number of collision and injuries"), 
