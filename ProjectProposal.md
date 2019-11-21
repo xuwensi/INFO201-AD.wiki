@@ -67,8 +67,14 @@ We will also be data wrangling the different datasets from each decade of F1 and
 * Used Appropriate collection methods: Unknown    
 * Appropriate provenance and curation: Unknown. Chris G. declared that the dataset was downloaded from ergast.com at the conclusion of the 2017 season and was originally gathered and published by Chris Newell.   
 * Algorithmic bias: None   
-* Data weaponization potential: None    
-
+* Data weaponization potential: None  
+* The envisioning cards we used for our stakeholders were automotive manufacturers, government departments that are responsible for global warming, and environmental associations.   
+* The strength of our dataset is that we were able to find datasets that we thought could have related to the increase of safety in certain vehicles and which manufacturer was responsible for making those vehicles.
+* The weakness of our dataset is that we were not able to find data on exactly how safe the vehicles we were looking at are and what aspect of those vehicles made the vehicle safer than others.
+* We organized our data by separating our information to a different CSV file in our GitHub.
+* We did not reshape our data.
+* We did not use the missing values.
+  
 ### **4.0 Information Visualizations**   
 First, we visualized the data set by giving the user a general sense of where F1 races occur around the world by creating an interactive map showing the exact locations of where each race track is around the world. Clicking on the location will allow the user to get more detailed information such as the track’s name.    
 Second, we created a bar chart to compare the injury and collisions that occurred from 1970-2017, allowing the users to get a general sense of how safety has improved in formula one, with incidents decreasing over the years.
