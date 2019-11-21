@@ -86,7 +86,8 @@ Learned lessons: We learned that even though we get data straight from reliable 
 ### **7.0 References**    
 [1] 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.     
 [2] (n.d.). Retrieved from https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15.   
-[3] History of F1 Safety. (n.d.). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety.html.   
+[3] History of F1 Safety. (n.d.). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety.html.  
+[4] 1970s and 1980s. (2015, January 13). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety/1970s_and_1980s.html. 
 
 ### **Appendix 1: DataDictionary**
 | Variable Name | Description | Data Type | Measurement Type|
