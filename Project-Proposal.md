@@ -4,10 +4,10 @@ Fast and Furious
 The Lowering Of Carbon Emissions Through Innovative Automotive Designs
 
 ### **Team Member Names**  
-Wensi Xu  
-Kelvin Kam
-Chris Yee
-Hannah Shin
+Wensi Xu     
+Kelvin Kam   
+Chris Yee   
+Hannah Shin   
 
 ###  **1.0 Introduction**
   * 1.1 Problem Situation:  
