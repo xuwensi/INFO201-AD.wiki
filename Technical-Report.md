@@ -17,37 +17,37 @@ University of Washington
 Autumn 2019  
 
 ###  **1.0 Introduction**
-  * 1.1 Problem Situation:  
-     * Direct stakeholders: The F1 drivers and the workers on their teams, their companies, and manufacturers of the cars and the parts.   
-     * Indirect stakeholders: Viewers and families of racers.   
+  * **1.1 Problem Situation:**  
+     * **Direct stakeholders:** The F1 drivers and the workers on their teams, their companies, and manufacturers of the cars and the parts.   
+     * **Indirect stakeholders:** Viewers and families of racers.   
 
-     * (see the Envisioning Cards). What values and tensions are in play for societies and individual people?   
+     * **What values and tensions are in play for societies and individual people?**   
         Choose Desired Values: There are specific parts of the cars designed to protect the drivers from extensive damage 
 Elicit Stakeholder Views and Values: The producers of the shows (direct stakeholders) affect the safety of the drivers but in doing so may deter fans from watching the shows due to the sacrificed aesthetic for safety.       
 
-     * What are the general issues at stake?   
+     * **What are the general issues at stake?**   
          * The lives of the drivers    
          * The ethical argument between money, aesthetics, and safety when it comes to buying safer parts for the car   
    
-     * What policy and ethical elements bear on the problem?    
+     * **What policy and ethical elements bear on the problem?**    
          * Is sacrificing safety worth the financial costs and program aesthetics?   
 
-     * How are you building on this work?   
+     * **How are you building on this work?**   
          * By visually showcasing the overview comparisons and the condensed data all on one centralized source   
 
-     * Why do you care about this problem and what motivates you to work on it?   
+     * **Why do you care about this problem and what motivates you to work on it?**   
          * Everyone’s life is important, therefore we should always strive to improve safety in any dangerous situation. There are countless accounts of companies sacrificing the safety of their clients for the sake of saving money or for visual purposes.   
 
-     * Representation over time: As time went on, more and more information about certain car parts and new safety protocols have had immensely decreased the number of crashed in the past few decades.
+     * **Representation over time:** As time went on, more and more information about certain car parts and new safety protocols have had immensely decreased the number of crashed in the past few decades.
 Work of the future: Changing the current system by introducing new tests and new materials may decrease the racing speed times, however, it also decreases the risks of the driver’s life.
  
-  * 1.2 What is the problem?    
+  * **1.2 What is the problem?**   
 What variables caused the decrease in the number of car crashes in the F1 races over the years?          
 
-  * 1.3 What does it matter?   
+  * **1.3 What does it matter?**   
 This is important because Formula 1 is one of the top racing shows in the country, which means that there are thousands of viewers. People watch these shows but seldom think about the risks associated with racing going hundreds of miles per hour. Every piece of the car and passing every protocol counts. It is extremely distressing to see a racer lose their life on live television, therefore having a website that condenses and presents all of the previous data and trends to hopefully help the direct stakeholders understand how to continuously prevent accidents from occurring.   
 
-  * 1.4 How it will be addressed？  
+  * **1.4 How it will be addressed?**  
 We will be addressing the problem by visualizing the trends of car accidents throughout the decades of F1. By showcasing the trend and providing a universal point for all of the data, the direct workers for F1 can look into this data and see where their new measures were effective and ineffective for increasing safety for drivers.   
 We will also be data wrangling the different datasets from each decade of F1 and join them by their ID column to compare the data.    
 
@@ -84,10 +84,13 @@ Second, we created a bar chart to compare the injury and collisions that occurre
 We downloaded our data as CSV files from Kaggle. The packages we used in this project are “dplyr”, “knitr”, “ggplot2”, “leaflet” and “shiny”. We created a data folder and stored all the CSV files in the folder. We created “my_ui.R” and “my_server.R” to store the codes of the user interface and server. Two graphs were created: a geographical map and a bar chart. The geographical map shows the number of injuries in different locations, providing our users with a more detailed and easily understandable visualization. The bar chart compared the total number of injuries and collisions by years, showing the users how safety has been improved in formula one.
 
 ### **6.0 Conclusion**  
-* Strengths: Our data and evidence showcase a strong trend, which means that we have a strong correlation case for determining what factors may have led to increased safety.    
-* Weaknesses: Although there are a lot of viewers watching F1, the problem we are discussing does not tackle hot issues such as homelessness or environmental disturbances. Therefore, we were pretty limited to legitimate and relatable data sources. The F1 data on the website mainly just provided a list of differences made, but no evidence of the solid data backing up how those changes decreased safety risks.
+* **Strengths:**   
+Our data and evidence showcase a strong trend, which means that we have a strong correlation case for determining what factors may have led to increased safety.    
+* **Weaknesses:**    
+Although there are a lot of viewers watching F1, the problem we are discussing does not tackle hot issues such as homelessness or environmental disturbances. Therefore, we were pretty limited to legitimate and relatable data sources. The F1 data on the website mainly just provided a list of differences made, but no evidence of the solid data backing up how those changes decreased safety risks.
 Learned lessons: We learned that even though we get data straight from reliable sources, we still need to be cautious with what we are wrangling from the data set to prevent unnecessary overload of information that does not pertain to our topic. We also learned that certain parts of the dataset can be “spotty”, which caused us to look for different column relationships.   
-* Future work: Maybe people who have the desire to look further into the data about safety for F1 can go more in-depth with their research to not only find the correlation between safety changes and the number of accidents but also find a correlation to specific changes such as maybe engine sizes to present a more detailed case.
+* **Future work:**   
+Maybe people who have the desire to look further into the data about safety for F1 can go more in-depth with their research to not only find the correlation between safety changes and the number of accidents but also find a correlation to specific changes such as maybe engine sizes to present a more detailed case.
 
 ### **7.0 References**    
 [1] 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.     
