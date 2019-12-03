@@ -18,8 +18,10 @@ Autumn 2019
 
 ###  **1.0 Introduction**
   * **1.1 Problem Situation:**    
-Our direct stakeholders are the F1 drivers and the workers on their teams, their companies, and manufacturers of the cars and the parts. The indirect stakeholders are the viewers and families of racers. There are specific parts of the cars designed to protect the drivers from extensive damage.    
-The producers of the shows (direct stakeholders) affect the safety of the drivers but in doing so may deter fans from watching the shows due to the sacrificed aesthetic for safety. The general issues at stake are the lives of the drivers and the ethical argument between money, aesthetics, and safety when it comes to buying safer parts for the car. The policy and ethical elements bear on the problem are that whether sacrificing safety worth the financial costs and program aesthetics? We will build on this by visually showcasing the overview comparisons and the condensed data all on one centralized source.     
+Our direct stakeholders are the F1 drivers and the workers on their teams, their companies, and manufacturers of the cars and the parts. The indirect stakeholders are the viewers and families of racers. There are specific parts of the cars designed to protect the drivers from extensive damage.   
+    
+The producers of the shows (direct stakeholders) affect the safety of the drivers but in doing so may deter fans from watching the shows due to the sacrificed aesthetic for safety. The general issues at stake are the lives of the drivers and the ethical argument between money, aesthetics, and safety when it comes to buying safer parts for the car. The policy and ethical elements bear on the problem are that whether sacrificing safety worth the financial costs and program aesthetics? We will build on this by visually showcasing the overview comparisons and the condensed data all on one centralized source.  
+      
 We care about this problem because everyone’s life is important, therefore we should always strive to improve safety in any dangerous situation. There are countless accounts of companies sacrificing the safety of their clients for the sake of saving money or for visual purposes. As time went on, more and more information about certain car parts and new safety protocols have had immensely decreased the number of crashed in the past few decades. Some works of the future can be changing the current system by introducing new tests and new materials may decrease the racing speed times, however, it also decreases the risks of the driver’s life.
  
   * **1.2 What is the problem?**   
@@ -56,9 +58,10 @@ We will also be data wrangling the different datasets from each decade of F1 and
 * We did not use the missing values.
   
 ### **4.0 Information Visualizations**   
-First, we visualized the data set by giving the user a general sense of where F1 races occur around the world by creating an interactive map showing the exact locations of where each race track is around the world. Clicking on the location will allow the user to get more detailed information such as the track’s name.  
-![](https://github.com/xuwensi/INFO201-AD/blob/master/map.png)       
-Second, we created a bar chart to compare the injury and collisions that occurred from 1970-2017, allowing the users to get a general sense of how safety has improved in formula one, with incidents decreasing over the years.
+First, we visualized the data set by giving the user a general sense of where F1 races occur around the world by creating an interactive map showing the exact locations of where each race track is around the world. Clicking on the location will allow the user to get more detailed information such as the track’s name. [4]
+![](https://github.com/xuwensi/INFO201-AD/blob/master/map.png)    
+    
+Second, we created a bar chart to compare the injury and collisions that occurred from 1970-2017, allowing the users to get a general sense of how safety has improved in formula one, with incidents decreasing over the years. [4]
 ![](https://github.com/xuwensi/INFO201-AD/blob/master/barChart.png)   
 
 ### **5.0 Technical description of Shiny application**  
