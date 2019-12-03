@@ -17,29 +17,8 @@ University of Washington
 Autumn 2019  
 
 ###  **1.0 Introduction**
-  * **1.1 Problem Situation:**  
-     * **Direct stakeholders:** The F1 drivers and the workers on their teams, their companies, and manufacturers of the cars and the parts.   
-     * **Indirect stakeholders:** Viewers and families of racers.   
-
-     * **What values and tensions are in play for societies and individual people?**   
-        Choose Desired Values: There are specific parts of the cars designed to protect the drivers from extensive damage 
-Elicit Stakeholder Views and Values: The producers of the shows (direct stakeholders) affect the safety of the drivers but in doing so may deter fans from watching the shows due to the sacrificed aesthetic for safety.       
-
-     * **What are the general issues at stake?**   
-         * The lives of the drivers    
-         * The ethical argument between money, aesthetics, and safety when it comes to buying safer parts for the car   
-   
-     * **What policy and ethical elements bear on the problem?**    
-         * Is sacrificing safety worth the financial costs and program aesthetics?   
-
-     * **How are you building on this work?**   
-         * By visually showcasing the overview comparisons and the condensed data all on one centralized source   
-
-     * **Why do you care about this problem and what motivates you to work on it?**   
-         * Everyone’s life is important, therefore we should always strive to improve safety in any dangerous situation. There are countless accounts of companies sacrificing the safety of their clients for the sake of saving money or for visual purposes.   
-
-     * **Representation over time:** As time went on, more and more information about certain car parts and new safety protocols have had immensely decreased the number of crashed in the past few decades.
-Work of the future: Changing the current system by introducing new tests and new materials may decrease the racing speed times, however, it also decreases the risks of the driver’s life.
+  * **1.1 Problem Situation:**    
+Our direct stakeholders are the F1 drivers and the workers on their teams, their companies, and manufacturers of the cars and the parts. The indirect stakeholders are the viewers and families of racers. There are specific parts of the cars designed to protect the drivers from extensive damage. The producers of the shows (direct stakeholders) affect the safety of the drivers but in doing so may deter fans from watching the shows due to the sacrificed aesthetic for safety. The general issues at stake are the lives of the drivers and the ethical argument between money, aesthetics, and safety when it comes to buying safer parts for the car. The policy and ethical elements bear on the problem are that whether sacrificing safety worth the financial costs and program aesthetics? We will build on this by visually showcasing the overview comparisons and the condensed data all on one centralized source. We care about this problem because everyone’s life is important, therefore we should always strive to improve safety in any dangerous situation. There are countless accounts of companies sacrificing the safety of their clients for the sake of saving money or for visual purposes. As time went on, more and more information about certain car parts and new safety protocols have had immensely decreased the number of crashed in the past few decades. Some works of the future can be changing the current system by introducing new tests and new materials may decrease the racing speed times, however, it also decreases the risks of the driver’s life.
  
   * **1.2 What is the problem?**   
 What variables caused the decrease in the number of car crashes in the F1 races over the years?          
@@ -56,10 +35,9 @@ We will also be data wrangling the different datasets from each decade of F1 and
   * How has the number of crashes and deaths decreased throughout the decades?      
   * What caused the increase or decrease in deaths and risk in the F1 races?      
   
-### **3.0 The data set**   
-
+### **3.0 The data set**     
 * Name: Formula 1 Race Data    
-* This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons.    
+* This dataset was updated to Kaggle.com by Chris G. on Nov 28th, 2017. It contains data about Formula one from 1950 through the 2017 season, consisting of tables describing constructors, race drivers, lap times, races, results of each race, and seasons. [    
 * https://www.kaggle.com/cjgdev/formula-1-race-data-19502017     
 * Number of observations: 23781    
 * Number of attributes: 68     
