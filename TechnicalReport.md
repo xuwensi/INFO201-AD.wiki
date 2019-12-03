@@ -77,9 +77,9 @@ We will also be data wrangling the different datasets from each decade of F1 and
   
 ### **4.0 Information Visualizations**   
 First, we visualized the data set by giving the user a general sense of where F1 races occur around the world by creating an interactive map showing the exact locations of where each race track is around the world. Clicking on the location will allow the user to get more detailed information such as the track’s name.  
-[[/map.png]]     
+![](https://github.com/xuwensi/INFO201-AD/blob/master/map.png)       
 Second, we created a bar chart to compare the injury and collisions that occurred from 1970-2017, allowing the users to get a general sense of how safety has improved in formula one, with incidents decreasing over the years.
-
+![](https://github.com/xuwensi/INFO201-AD/blob/master/barChart.png)   
 
 ### **5.0 Technical description of Shiny application**  
 We downloaded our data as CSV files from Kaggle. The packages we used in this project are “dplyr”, “knitr”, “ggplot2”, “leaflet” and “shiny”. We created a data folder and stored all the CSV files in the folder. We created “my_ui.R” and “my_server.R” to store the codes of the user interface and server. Two graphs were created: a geographical map and a bar chart. The geographical map shows the number of injuries in different locations, providing our users with a more detailed and easily understandable visualization. The bar chart compared the total number of injuries and collisions by years, showing the users how safety has been improved in formula one.
