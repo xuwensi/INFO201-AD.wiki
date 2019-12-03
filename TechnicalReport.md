@@ -76,7 +76,8 @@ We will also be data wrangling the different datasets from each decade of F1 and
 * We did not use the missing values.
   
 ### **4.0 Information Visualizations**   
-First, we visualized the data set by giving the user a general sense of where F1 races occur around the world by creating an interactive map showing the exact locations of where each race track is around the world. Clicking on the location will allow the user to get more detailed information such as the track’s name.    
+First, we visualized the data set by giving the user a general sense of where F1 races occur around the world by creating an interactive map showing the exact locations of where each race track is around the world. Clicking on the location will allow the user to get more detailed information such as the track’s name.  
+[[/map.png]]     
 Second, we created a bar chart to compare the injury and collisions that occurred from 1970-2017, allowing the users to get a general sense of how safety has improved in formula one, with incidents decreasing over the years.
 
 
