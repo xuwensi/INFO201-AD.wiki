@@ -1,5 +1,5 @@
 ### **Code Name:**  
-Fast and Furious [superscript(1)]
+Fast and Furious
 
 ### **Working Title:**  
 Formula 1 Safety
@@ -94,10 +94,10 @@ Learned lessons: We learned that even though we get data straight from reliable 
 Maybe people who have the desire to look further into the data about safety for F1 can go more in-depth with their research to not only find the correlation between safety changes and the number of accidents but also find a correlation to specific changes such as maybe engine sizes to present a more detailed case.
 
 ### **7.0 References**    
-* 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.      
-* (n.d.). Retrieved from https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15.       
-* History of F1 Safety. (n.d.). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety.html.     
-* 1970s and 1980s. (2015, January 13). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety/1970s_and_1980s.html.    
+* [1] 2017 DHL Fastest Pit Stop Award. (2017, March 26). Retrieved from https://www.formula1.com/en/results/awards/dhl-fastest-pit-stop-2017.html.      
+* [2] (n.d.). Retrieved from https://www.f1technical.net/forum/viewtopic.php?t=25999&start=15.       
+* [3] History of F1 Safety. (n.d.). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety.html.     
+* [4] 1970s and 1980s. (2015, January 13). Retrieved from https://www.formula1.com/en/championship/inside-f1/safety/history-of-F1-safety/1970s_and_1980s.html.    
 
 ### **Appendix 1: DataDictionary**
 | Variable Name | Description | Data Type | Measurement Type|
